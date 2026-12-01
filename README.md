@@ -1,4 +1,4 @@
-# Hi, I'm Raphael Antioquia 👋
+ # Hi, I'm Raphael Antioquia 👋
 
 **Backend-focused Full-Stack Software Developer**
 
@@ -41,6 +41,8 @@ Receives authenticated application error events, aggregates them into incidents 
 ![Supabase](https://img.shields.io/badge/Supabase-25865D?style=flat-square&logo=supabase&logoColor=white)
 
 A full-stack application featuring persistent timers, manual time entry, session history, and timezone-aware productivity analytics.
+
+[![Watch Engineering Demo](https://img.shields.io/badge/Watch_Engineering_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/YgYLmMKVKdY)
 
 - **Application security:** Database-enforced user isolation through row-level security, least-privilege grants, and default-deny SQL function permissions.
 - **Data integrity:** PostgreSQL GiST exclusion constraints prevent overlapping time entries, while composite foreign keys enforce ownership boundaries.
